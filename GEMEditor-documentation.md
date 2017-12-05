@@ -26,4 +26,4 @@ GEMEditor is built using the following packages:
 * Pytest for testing ([Github](https://github.com/pytest-dev/pytest))
 * SQLAlchemy for database manipulations ([Website](http://www.sqlalchemy.org/))
 
-These packages are installed automatically when GEMEditor is installed from [pypi](https://pypi.python.org/pypi/GEMEditor).
+These packages are installed automatically during the installation from [pypi](https://pypi.python.org/pypi/GEMEditor).
