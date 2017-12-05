@@ -1,5 +1,3 @@
-# Main menus of GEMEditor
-
 ## File
 
 > New model
