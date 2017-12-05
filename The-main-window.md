@@ -1,0 +1,3 @@
+The main window of GEMEditor displayes the currently loaded model. The different model items are displayed in separate tabs. The first tab contains information about the model e.g. name and compartments present. Additionally basic stats about the GEMEditor specific items i.e. evidence, testcases and references are displayed.
+
+![main window](https://github.com/JuBra/GEMEditor/blob/gh-pages/docs/img/window-main.png)
