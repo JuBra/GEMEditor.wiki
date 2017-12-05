@@ -61,3 +61,8 @@ All reactions contributing to the total turnover of the metabolite are displayed
 If you are particularly interested in a specific reaction and the surrounding network of reactions you can open a dialog with all the loaded maps containing the reaction by rickt-clicking on the entry and chosing show on maps.
 
 ![open reaction maps](https://github.com/JuBra/GEMEditor/blob/gh-pages/docs/img/open-reaction-maps.png)
+<br><br>
+
+The resulting dialog contains one tab for each map that contains the selected reaction.
+<br><br>
+![dialog maps](https://github.com/JuBra/GEMEditor/blob/gh-pages/docs/img/dialog-maps.png)
