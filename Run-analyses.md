@@ -13,23 +13,28 @@ The solution opens automatically and is added to the list of solutions (4.) for 
 ![tab-analysis](https://github.com/JuBra/GEMEditor/blob/gh-pages/docs/img/tab-analysis.png)
 
 
-# Analyses
+## Available Analyses
 The analyses currently supported are listed below.
 
-## Flux Balance Analysis (FBA)
+### Flux Balance Analysis (FBA)
 FBA is the standard analysis that can be run using a genome-scale model computing a solution optimizing for a given objective function.
 
-## Parsimonious FBA
+### Parsimonious FBA
 A derivative of FBA which additionally minimizes the sum of fluxes.
 
-## Loopless FBA
+### Loopless FBA
 A derivative of FBA which removes cycles in the solution
 
-## Flux Variability Analysis (FVA)
+### Flux Variability Analysis (FVA)
 As there are usually multiple optimal solutions, FVA is used to compute the min and max flux of each reaction that is feasible without the solution becoming suboptimal.
 
-## Single Gene Deletion
+### Single Gene Deletion
 Simulate the effect of knocking out all individual genes one at a time.
 
-## Single Reaction Deletion
+### Single Reaction Deletion
 Simulate the effect of disabling all individual reactions one at a time.
+
+# Solution dialog
+A solution dialog displays the selected solution in a tabular format. Solutions from [FBA](https://github.com/JuBra/GEMEditor/wiki/Run-analyses#flux-balance-analysis-fba), [pFBA](https://github.com/JuBra/GEMEditor/wiki/Run-analyses#parsimonious-fba) and [loopless FBA](https://github.com/JuBra/GEMEditor/wiki/Run-analyses#loopless-fba) are displayed in the standard solution dialog.
+
+
