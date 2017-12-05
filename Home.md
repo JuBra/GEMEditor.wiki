@@ -2,6 +2,8 @@
 
 Welcome to the documentation of GEMEditor. On this pages you can find the features implemented in the latest release of on [pypi](https://pypi.python.org/pypi/GEMEditor). 
 
+
+# Dependencies
 GEMEditor is built using the following packages:
 
 * COBRApy for simulation ([Github](https://github.com/opencobra/cobrapy))
