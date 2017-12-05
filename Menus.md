@@ -1,111 +1,59 @@
 ## File
 
-> New model
+`> New model` Open an empty model
 
-Open an empty model
+`> Open model` Open existing model in SBML format
 
-> Open model
+`> Load test model` Load the _E. coli_ iJO1366 model as test model
 
-Open existing model in SBML format
+`> Save model` Write model to file in SBML format
 
-> Load test model
+`> Close model` Close model without saving changes
 
-Load the _E. coli_ iJO1366 model as test model
-
-> Save model
-
-Write model to file in SBML format
-
-> Close model
-
-Close model without saving changes
-
-> Close Editor
-
-Exit GEMEditor
-
+`> Close Editor` Exit GEMEditor
 
 
 ## Edit
 
-> Settings
-
-Change GEMEditor settings
-
-
+`> Settings` Change GEMEditor settings
 
 ## Model
 
-> Maps
+`> Maps` Open maps dialog
 
-Open maps dialog
+`> Quality control > Find duplicate metabolites` Show duplicated metabolites
 
-> Quality control > Find duplicate metabolites
+`> Quality control > Find duplicated reactions` Show duplicated reactions
 
-Show duplicated metabolites
+`> Quality control > Update formulas` Fill in missing metabolite formulas
 
-> Quality control > Find duplicated reactions
+`> Quality control > Simplify gene trees` Simplify gene reaction associations
 
-Show duplicated reactions
+`> Evidences > Add batch` Add multiple evidence items from table
 
-> Quality control > Update formulas
+`> Evidences > Check evidences` Check for all evidences if the current model satisfies the assertions
 
-Fill in missing metabolite formulas
+`> References > Browse pubmed` Open PubmedBrowser allowing the user to add references directly from pubmed
 
-> Quality control > Simplify gene trees
-
-Simplify gene reaction associations
-
-> Evidences > Add batch
-
-Add multiple evidence items from table
-
-> Evidences > Check evidences
-
-Check for all evidences if the current model satisfies the assertions
-
-> References > Browse pubmed
-
-Open PubmedBrowser allowing the user to add references directly from pubmed
-
-> Statistics
-
-Run detailed model statistics
+`> Statistics` Run detailed model statistics
 
 ## MetaNetX
 
-> Add metabolite
+`> Add metabolite` Add metabolite from the MetaNetX database
 
-Add metabolite from the MetaNetX database
+`> Add reaction` Add reaction from the MetaNetX database
 
-> Add reaction
+`> Mapping > Load from file` Load mapping between model and database from file
 
-Add reaction from the MetaNetX database
+`> Mapping > Save to file` Save mapping between model items and database to file
 
-> Mapping > Load from file
+`> Mapping > Auto annotate` Retrieve annotations from the MetaNetX database
 
-Load mapping between model and database from file
+`> Mapping > Check consistency` Check existing annotations against the MetaNetX database
 
-> Mapping > Save to file
-
-Save mapping between model items and database to file
-
-> Mapping > Auto annotate 
-
-Retrieve annotations from the MetaNetX database
-
-> Mapping > Check consistency
-
-Check existing annotations against the MetaNetX database
-
-> Update mapping
-
-Update the model database mapping
-
+`> Update mapping` Update the model database mapping
 
 
 ## Help
 
-> About
-
-Show the about dialog
+`> About` Show the about dialog
