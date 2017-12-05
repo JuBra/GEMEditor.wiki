@@ -25,11 +25,13 @@ Close model without saving changes
 Exit GEMEditor
 
 
+
 ## Edit
 
 > Settings
 
 Change GEMEditor settings
+
 
 
 ## Model
@@ -99,6 +101,7 @@ Check existing annotations against the MetaNetX database
 > Update mapping
 
 Update the model database mapping
+
 
 
 ## Help
