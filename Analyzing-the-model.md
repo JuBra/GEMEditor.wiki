@@ -35,7 +35,7 @@ Simulate the effect of knocking out all individual genes one at a time.
 Simulate the effect of disabling all individual reactions one at a time.
 
 # Solution dialog
-A solution dialog displays the selected solution in a tabular format. Solutions from [FBA](https://github.com/JuBra/GEMEditor/wiki/Run-analyses#flux-balance-analysis-fba), [pFBA](https://github.com/JuBra/GEMEditor/wiki/Run-analyses#parsimonious-fba) and [loopless FBA](https://github.com/JuBra/GEMEditor/wiki/Run-analyses#loopless-fba) are displayed in the standard solution dialog. The solution can easily be inspected by filtering for specific reactions types or searching for names/values of reactions of interest.
+A solution dialog displays the selected solution in a tabular format. Solutions from [FBA](https://github.com/JuBra/GEMEditor/wiki/Analyzing-the-model#flux-balance-analysis-fba), [pFBA](https://github.com/JuBra/GEMEditor/wiki/Analyzing-the-model#parsimonious-fba) and [loopless FBA](https://github.com/JuBra/GEMEditor/wiki/Analyzing-the-model#loopless-fba) are displayed in the standard solution dialog. The solution can easily be inspected by filtering for specific reactions types or searching for names/values of reactions of interest.
 
 ![solution dialog](https://github.com/JuBra/GEMEditor/blob/gh-pages/docs/img/dialog-solution.png)
 
