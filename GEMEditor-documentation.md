@@ -1,4 +1,3 @@
-# GEMEditor documentation
 
 Welcome to the documentation of GEMEditor. On this pages you can find the features implemented in the latest release of on [pypi](https://pypi.python.org/pypi/GEMEditor). 
 
