@@ -1,0 +1,1 @@
+All experimental information stored in GEMEditor can be linked to the proper reference source. Reference objects can be added to both evidence items as well as test cases.
